@@ -8,7 +8,7 @@ export function Experience() {
     <Section
       id="experience"
       eyebrow="Experience"
-      title="Nine years shipping AI where mistakes are expensive."
+      title="Seven years shipping AI where mistakes are expensive."
       description="A reverse-chronological look at where I've built product — from consulting to enterprise fintech to consumer risk."
     >
       <div className="relative">

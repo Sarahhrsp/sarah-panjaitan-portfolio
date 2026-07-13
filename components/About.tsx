@@ -16,7 +16,7 @@ export function About() {
       <div className="grid gap-14 lg:grid-cols-[1fr_0.85fr]">
         <FadeIn className="space-y-5 text-lg leading-relaxed text-slate-600">
           <p>
-            I&apos;m an AI Product Manager who has spent the last nine years
+            I&apos;m an AI Product Manager who has spent the last seven years
             building products where getting it wrong isn&apos;t an option —
             fraud detection, credit underwriting, and payments risk. My work
             lives at the point where a model&apos;s prediction becomes
